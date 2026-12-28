@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.6",
+  "versionCode": 8,
+  "versionName": "0.7",
   "apk": "https://raw.githubusercontent.com/he1shub1z/Rogue-updates/main/Rogue.apk",
-  "notes": "0.6 (7)\nHand and head gestures change with what is being said. The helper works at his console in the corridor and the lab. Hands are no longer fists."
+  "notes": "0.7 (8)\nA sliding lab door. Elias and the helper come in separately. Real food on the desk. Server racks, cables, light strips, a robot arm and light rings around the thing."
 }
