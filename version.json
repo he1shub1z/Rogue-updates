@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9",
+  "versionCode": 12,
+  "versionName": "0.10",
   "apk": "https://raw.githubusercontent.com/he1shub1z/Rogue-updates/main/Rogue.apk",
-  "notes": "0.9 (11)\nBetter lighting: edge light around people, warmer skin, fabric texture, worn walls, shiny floors that catch the lamps."
+  "notes": "0.10 (12)\nReal shadows under everyone, lights that glow, film colour and smoother edges. If it lags or the screen goes black, tell me."
 }
