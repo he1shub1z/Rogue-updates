@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.5",
+  "versionCode": 7,
+  "versionName": "0.6",
   "apk": "https://raw.githubusercontent.com/he1shub1z/Rogue-updates/main/Rogue.apk",
-  "notes": "0.5 (6)\nThe alarm and the blast, with sound, red warning light and shake."
+  "notes": "0.6 (7)\nHand and head gestures change with what is being said. The helper works at his console in the corridor and the lab. Hands are no longer fists."
 }
