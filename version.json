@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.8.1",
+  "versionCode": 11,
+  "versionName": "0.9",
   "apk": "https://raw.githubusercontent.com/he1shub1z/Rogue-updates/main/Rogue.apk",
-  "notes": "0.8.1 (10)\nElias holds the photo with both hands and you can see it clearly. The thing gives off a soft light instead of dots."
+  "notes": "0.9 (11)\nBetter lighting: edge light around people, warmer skin, fabric texture, worn walls, shiny floors that catch the lamps."
 }
