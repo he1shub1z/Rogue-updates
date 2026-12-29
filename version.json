@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.13",
+  "versionCode": 16,
+  "versionName": "0.14",
   "apk": "https://raw.githubusercontent.com/he1shub1z/Rogue-updates/main/Rogue.apk",
-  "notes": "0.13 (15)\nSkip button for talks. Smoother walk through a plain door, facing the way people walk. Brighter, truer colours. Hands hold the photo properly. Quieter lab walls."
+  "notes": "0.14 (16)\nThe strut goes in through the chest. The door blows as you reach it and throws Elias back: burns, blood, a hand and part of a leg gone."
 }
